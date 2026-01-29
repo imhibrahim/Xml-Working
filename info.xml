@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<website
+xmlns:home="https://chichomez.netlify.app/"
+xmlns:about="https://chichomez.netlify.app/about"
+>
+
+<home:FEAUTURED>
+    <card  id="1">lamp1 img</card>
+    <card id="2">lamp2</card>
+    <card id="3">lamp3</card>
+</home:FEAUTURED>
+
+<about:COLLECTIONS>
+    <card id="1">40% off</card>
+    <card id="2">50% off</card>
+</about:COLLECTIONS>
+<home:ARRIVALS>
+      <card  id="1">lamp1 img</card>
+    <card id="2">lamp2</card>
+    <card id="3">lamp3</card>
+</home:ARRIVALS>
+
+<home:blog>
+    <living_lamp id="1">
+        lorem
+    </living_lamp>
+     <living_lamp id="2">
+        lorem
+    </living_lamp>
+     <living_lamp id="3">
+        lorem
+    </living_lamp>
+</home:blog>
+
+
+
+</website>
